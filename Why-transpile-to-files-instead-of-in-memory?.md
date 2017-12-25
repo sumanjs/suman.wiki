@@ -1,5 +1,5 @@
-
-**Why transpile/compile to disk instead of in memory?**
+Suman has full support for both in-memory and disk transpilation for JS based tests.
+Suman does not have a preference, but in general Suman may encourage developers to transpile test source to disk.
 
 There are at least 3 good reasons for this:
 
