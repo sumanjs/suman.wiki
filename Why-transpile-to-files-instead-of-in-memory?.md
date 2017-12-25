@@ -10,3 +10,8 @@ There are at least 3 good reasons for this:
 
 3. Code coverage - you will want/need to run Istanbul against your target files instead of source files.
 
+
+On the other hand, the advantages of in-memory are significant. The biggest advantage is:
+
+
+1. By monkey-patching require(), babel-register and ts-node can ensure all relevant files get transpiled. It can be difficult to ensure all source gets included and transpiled when writing target files to disk.
