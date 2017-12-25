@@ -1,0 +1,12 @@
+
+**Why transpile/compile to disk instead of in memory?**
+
+There are at least 3 good reasons for this:
+
+
+1. If you have already transpiled the file, and the source files haven't changed since, then you don't need to transpile again! Saves time when executing the tests. This is a big one :) In other words, maybe your application code has changed, but your test source hasn't. So just run the test target files, without re-transpiling them.
+
+2. Transpiled test files on disk helps you debug, in this case of transpilation issues, etc. Babel, TypeScript, etc, are still not perfect.
+
+3. Code coverage - you will want/need to run Istanbul against your target files instead of source files.
+
