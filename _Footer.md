@@ -1,0 +1,1 @@
+Suman Wiki footer
